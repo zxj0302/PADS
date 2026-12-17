@@ -14,6 +14,8 @@
 
 Code for the paper *On Echo Chamber Cores and Their Detection*. It finds the nucleus of an echo chamber, grows that nucleus into the surrounding chamber, and uses it as a target for polarization mitigation.
 
+> **Author Rebuttal:** Complete rebuttal tables, additional validations, and revised proofs are available in [rebuttal/full_rebuttal.md](rebuttal/full_rebuttal.md).
+
 ## Contents
 
 - [Overview](#overview)
